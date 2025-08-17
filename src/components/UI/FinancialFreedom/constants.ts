@@ -26,7 +26,7 @@ export const desktopBriefNotePhrase = [
 export const mobileHeaderPhrase = ['Your Work,', 'Your Way'];
 export const mobileParagraphPhrase = [
   'We believe freelancing should be about skills, not',
-  "endless proposals. That's why we built a faster,",
+  "endless proposals. That&apos;s why we built a faster,",
   'fairer way to connect with clients.',
 ];
 
