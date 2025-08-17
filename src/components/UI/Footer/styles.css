@@ -1,0 +1,79 @@
+.waitlist-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.waitlist-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.waitlist-subtitle {
+  font-size: 1.25rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.waitlist-form-container {
+  max-width: 28rem;
+  margin: 0 auto 2rem;
+
+}
+
+.waitlist-form {
+  display: flex;
+  /* flex-direction: column; */
+  align-items: center;
+  justify-content: center;
+  /* background: rgba(255, 255, 255, 0.1); */
+  gap: 1rem;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 640px) {
+  .waitlist-form {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 768px) {
+  .waitlist-title {
+    font-size: 2.25rem;
+  }
+}
+
+/* Optional: Enhanced styling with animations */
+.waitlist-section {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.waitlist-title {
+  background: linear-gradient(135deg, #ffffff 0%, #e5e7eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.waitlist-subtitle {
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+
+.waitlist-section:hover .waitlist-subtitle {
+  opacity: 1;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

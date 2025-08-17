@@ -11,7 +11,7 @@ const Preloader = ({
 }: {
   setComplete: Dispatch<SetStateAction<boolean>>;
 }) => {
-  const word = ['R', 'a', 'f', 't'];
+  const word = ['G', 'o', 'W', 'o', 'r', 'k']; // The word to be animated
 
   const spans = useRef<any>([]); // Create a ref to store the span elements
   const imageRef = useRef(null);

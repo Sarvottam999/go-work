@@ -13,13 +13,23 @@ export default function Home() {
   return (
     <main>
       <HeroSection />
-      <Featured />
-      <OffersSection />
+      {/* <Featured /> */}
+      <section id="about">
+
       <FinancilaFreedom />
+      </section>
+
+      <section id="feature">
+      <OffersSection />
+
+      </section>
       <FinancialFuture />
-      <IntroSection />
-      <JoinSection />
+
+      {/* <IntroSection /> */}
+      {/* <JoinSection /> */}
+      <section id="faq">
       <FAQ />
+      </section>
     </main>
   );
 }

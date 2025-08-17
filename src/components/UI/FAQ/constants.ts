@@ -5,6 +5,7 @@ type FAQItem = {
 
 export const desktopHeaderPhrase = ['Frequently asked', 'questions'];
 export const mobileHeaderPhrase = ['Frequently', 'asked', 'questions'];
+
 export const animate = {
   initial: {
     y: '100%',
@@ -19,23 +20,53 @@ export const animate = {
 
 export const faqData: FAQItem[] = [
   {
-    question: 'How do I create an account with RAFT?',
+    question: 'How do I join a project?',
     answer:
-      'Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
+      'Simply click the "I’m Doing It" button on any open project. You can start working instantly and share your progress in real time.',
   },
   {
-    question: 'How does RAFT ensure the security of my financial data?',
+    question: 'How are freelancers selected?',
     answer:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
+      'Clients choose based on your actual progress and output, not just proposals. This ensures a fair and transparent selection process.',
   },
   {
-    question: 'What types of transactions can I perform with RAFT?',
+    question: 'Do I need to pay to participate?',
     answer:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
+      'No, joining projects and showcasing your work is completely free. There are no hidden fees for freelancers.',
   },
   {
-    question: 'What benefits does RAFT offer for wealth management?',
+    question: 'Can clients remove a freelancer mid-project?',
     answer:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.',
+      'Yes, if a freelancer isn’t updating progress, clients can release them and select another participant to keep the project moving.',
+  },
+  {
+    question: 'How do clients post a project?',
+    answer:
+      'Clients can create a project by filling out a simple form with details, deadlines, and expectations. Once live, freelancers can immediately start working.',
+  },
+  {
+    question: 'Can multiple freelancers work on the same project?',
+    answer:
+      'Yes, multiple freelancers can start at the same time. The client then picks the most suitable freelancer based on real-time progress.',
+  },
+  {
+    question: 'Is there a progress deadline for freelancers?',
+    answer:
+      'Yes, freelancers must update their progress regularly. Failure to update may result in removal from the project so others can take over.',
+  },
+  {
+    question: 'How do clients ensure quality work?',
+    answer:
+      'Clients can monitor live updates, review submitted progress, and switch to another freelancer if quality or consistency isn’t met.',
+  },
+  {
+    question: 'Can clients hire more than one freelancer?',
+    answer:
+      'Yes, clients may choose to continue with more than one freelancer if they want diverse outputs or faster delivery.',
+  },
+  {
+    question: 'What happens after a project is completed?',
+    answer:
+      'Once the freelancer completes the work, the client reviews it. If satisfied, the project is marked as complete and closed.',
   },
 ];

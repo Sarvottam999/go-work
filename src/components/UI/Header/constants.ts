@@ -22,15 +22,15 @@ export const menu = {
 };
 export const links = [
   {
-    url: '/',
-    linkTo: 'Solutions',
-  },
-  {
-    url: '/',
-    linkTo: 'Learn',
-  },
-  {
-    url: '/',
+    url: '/#about',
     linkTo: 'About',
+  },
+  {
+    url: '/#feature',
+    linkTo: 'Features',
+  },
+  {
+    url: '/#faq',
+    linkTo: 'FAQ\'s',
   },
 ];

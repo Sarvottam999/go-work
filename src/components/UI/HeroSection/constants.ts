@@ -1,13 +1,13 @@
 // For desktop
-export const phrases = ['Building the future of', 'banking.'];
+export const phrases = ['Just complete the work', '— and take your money.'];
 export const paragraphPhrases = [
-  "Experience the future of banking with RAFT. We're here to",
-  'empower your financial journey.',
+  "A new freelancing platform where clients post work and freelancers start immediately. No bidding, no delays",
+  '— the best work wins.',
 ];
 
 // For mobile
-export const mobilePhrases = ['Building the future', 'of banking'];
+export const mobilePhrases = ['Just complete the work', '— and take your money.'];
 export const mobileParagraphPhrases = [
-  "Experience the future of banking with RAFT. We're",
-  'here to empower your financial journey.',
+  "A new freelancing platform where clients post work and freelancers start immediately. No bidding, no delays",
+  '— the best work wins.',
 ];

@@ -3,7 +3,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Raft',
+  title: 'GoWork',
   description: 'Building the future of banking',
 };
 

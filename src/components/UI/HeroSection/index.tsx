@@ -11,16 +11,24 @@ import {
   paragraphPhrases,
   phrases,
 } from './constants';
+import { EmailSubscription } from '../FormWaitlist';
+import { Sparkles } from 'lucide-react';
 
 const HeroSection = () => {
   const isMobile = useIsMobile();
   return (
     <Wrapper>
       <Inner>
-        <Pill>
-          <span>Introducing Raft cards</span>
+        {/* <Pill>
+          <span>Introducing GoWork cards</span>
           <Image src={ic_chevron_right} alt="chevron-right" />
-        </Pill>
+        </Pill> */}
+
+<div className="badge">
+          <Sparkles size={16} />
+          Join thousands of subscribers
+        </div>
+        
         <HeroTextContainer>
           {isMobile ? (
             <>
@@ -34,7 +42,7 @@ const HeroSection = () => {
             </>
           )}
         </HeroTextContainer>
-        <GetStartedButton padding="1rem 2rem" />
+        <EmailSubscription   />
       </Inner>
     </Wrapper>
   );

@@ -57,9 +57,9 @@ const letterAnimationTwo = {
   },
 };
 
-const AnimatedLink = ({ title }: { title: string }) => {
+const AnimatedLink = ({ title, href }: { title: string; href?: string }) => {
   const [isHovered, setIsHovered] = useState(false);
-  return (
+  const content = (
     <Div
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
@@ -78,6 +78,17 @@ const AnimatedLink = ({ title }: { title: string }) => {
       </AbsoluteContainer>
     </Div>
   );
+
+  // If href is provided, wrap with anchor tag
+  if (href) {
+    return (
+      <a href={href} style={{ textDecoration: 'none', color: 'inherit' }}>
+        {content}
+      </a>
+    );
+  }
+
+  return content;
 };
 
 export default AnimatedLink;

@@ -17,6 +17,7 @@ import AnimatedLink from '@/components/Common/AnimatedLink';
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { links, menu } from './constants';
+import { scrollToAndFocus } from '@/components/utils';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,7 +25,7 @@ const Header = () => {
     <Wrapper>
       <Inner>
         <LogoContainer>
-          <Image src={raft_logo} alt="raft_logo" priority />
+          <Image src={raft_logo} alt="raft_logo" priority height={40}/>
           <BurgerMenu onClick={() => setIsOpen(!isOpen)}>
             <motion.div
               variants={menu}
@@ -36,12 +37,14 @@ const Header = () => {
         </LogoContainer>
         <Nav className={isOpen ? 'active' : ''}>
           {links.map((link, i) => (
-            <AnimatedLink key={i} title={link.linkTo} />
+            <AnimatedLink key={i} title={link.linkTo} href= {link.url}  />
           ))}
         </Nav>
         <CallToActions className={isOpen ? 'active' : ''}>
-          <AnimatedLink title="Login" />
-          <GetStartedButton padding="0.5rem 0.75rem" />
+          {/* <AnimatedLink title="Login" /> */}
+          <GetStartedButton padding="0.5rem 0.75rem" 
+            onClick={() => scrollToAndFocus('email-input')}
+/>
         </CallToActions>
       </Inner>
     </Wrapper>
@@ -49,3 +52,6 @@ const Header = () => {
 };
 
 export default Header;
+
+
+// Add this function where you need it (can be in a utils file or component)
