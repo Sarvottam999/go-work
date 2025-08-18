@@ -26,7 +26,7 @@ const HeroSection = () => {
 
 <div className="badge">
           <Sparkles size={16} />
-          Join thousands of subscribers
+          Be part of our early community
         </div>
         
         <HeroTextContainer>

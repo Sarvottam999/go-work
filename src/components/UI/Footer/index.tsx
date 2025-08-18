@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import raft_logo from '../../../../public/svgs/raft_logo.svg';
+import raft_logo from '../../../../public/svgs/raft_logo_light.svg';
 import qr_code from '../../../../public/svgs/qr_code.svg';
 import ic_google_playstore from '../../../../public/svgs/ic_google_playstore.svg';
 import ic_baseline_apple from '../../../../public/svgs/ic_baseline_apple.svg';
@@ -65,14 +65,22 @@ const Footer = () => {
     </div>
   </div>
 </div>
+
+<Image src={raft_logo} alt="raft_footer_logo" height={100} 
+
+// make it light gray
+style={{ color: '#D3D3D3', 
+
+}}
+/>
+
         <FooterLogo>
         </FooterLogo>
         <FooterMainContent>
           <FooterMiddle>
-            <QRContainer>
-          <Image src={raft_logo} alt="raft_footer_logo" height={100} />
+            {/* <QRContainer>
 
-              {/* <QRImageCtn>
+              <QRImageCtn>
                 <Image src={qr_code} alt="qr_code" />
               </QRImageCtn>
               <TextCtn>
@@ -81,10 +89,10 @@ const Footer = () => {
                   <Image src={ic_google_playstore} alt="playstore icon" />
                   <Image src={ic_baseline_apple} alt="apple icon" />
                 </IconCtn>
-              </TextCtn> */}
-            </QRContainer>
+              </TextCtn>
+            </QRContainer> */}
             <FooterNavigation>
-              {linksArr.map((l, i) => (
+              {/* {linksArr.map((l, i) => (
                 <GridColumn key={i}>
                   <h3>{l.title}</h3>
                   <LinksContainer>
@@ -93,7 +101,7 @@ const Footer = () => {
                     ))}
                   </LinksContainer>
                 </GridColumn>
-              ))}
+              ))} */}
             </FooterNavigation>
           </FooterMiddle>
           <FooterBottom>
