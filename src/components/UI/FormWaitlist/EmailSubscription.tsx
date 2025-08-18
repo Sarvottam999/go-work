@@ -15,7 +15,7 @@ interface EmailSubscriptionProps {
 const EmailSubscription: React.FC<EmailSubscriptionProps> = ({
   title = "Get early access & exclusive updates",
   subtitle = "Be the first to know about new features and special offers",
-  userCount = 500,
+  userCount = 50,
   showTrustIndicators = true,
   showSocialProof = true,
 }) => {

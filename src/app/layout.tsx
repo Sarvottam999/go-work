@@ -4,19 +4,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'GoWork',
-  description: 'Building the future of freelancing',
-  // icons: {
-  //   icon: '/logo.png',
-  // }
-  icons: {
-    icon: {
-      url: "./logo.png",
-      type: "image/png",
-    },
-    shortcut: { url: "./logo.png", type: "image/png" },
-  },
-
-  
+  description: 'Building the future of freelancer work. No proposals, no waiting — just work, progress, and results.',
 };
 
 export default function RootLayout({
